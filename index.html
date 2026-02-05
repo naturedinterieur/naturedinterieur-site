@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nature d’Intérieur – Site en construction</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --green-dark: #3f5324;
+            --green-soft: #7f9b4b;
+            --beige: #f4f1e8;
+            --white: #ffffff;
+            --shadow: rgba(0, 0, 0, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #eef2e6, var(--beige));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: var(--white);
+            max-width: 900px;
+            width: 100%;
+            padding: 60px 40px;
+            border-radius: 24px;
+            box-shadow: 0 40px 80px var(--shadow);
+            text-align: center;
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            background: var(--green-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            color: var(--green-dark);
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 1.15rem;
+            font-weight: 300;
+            color: #555;
+            margin-bottom: 50px;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: var(--green-soft);
+            margin: 0 auto 40px;
+            border-radius: 2px;
+        }
+
+        .infos {
+            font-size: 1rem;
+            line-height: 1.9;
+            color: #333;
+        }
+
+        .infos strong {
+            color: var(--green-dark);
+            font-weight: 600;
+        }
+
+        .contact-box {
+            margin-top: 40px;
+            padding: 25px;
+            background: #f8faf4;
+            border-radius: 16px;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.3rem;
+                letter-spacing: 2px;
+            }
+
+            .card {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="logo.png" alt="Nature d’Intérieur">
+        </div>
+
+        <h1>SITE EN CONSTRUCTION</h1>
+        <p class="tagline">
+            Nature, design et bien-être intérieur.<br>
+            Notre univers arrive très bientôt.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="infos contact-box">
+            <p><strong>Téléphone :</strong> 03.20.98.20.00</p>
+            <p><strong>Email :</strong> contact@naturedinterieur.com</p>
+            <p><strong>Adresse :</strong><br>
+                CRT2 Lesquin – 75 rue du Mont de Terre<br>
+                59273 Fretin
+            </p>
+        </div>
+
+        <footer>
+            © Nature d’Intérieur — Tous droits réservés
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
